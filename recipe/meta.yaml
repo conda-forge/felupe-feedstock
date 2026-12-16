@@ -1,12 +1,12 @@
 {% set name = "felupe" %}
-{% set version = "12.4.0" %}
+{% set version = "12.5.1" %}
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/felupe-{{ version }}.tar.gz
-  sha256: c21efe877b9ae9a5fb94390e127e4f67c04e10bbcbc6f9562934fa04f1c2ecaa
+  sha256: f0e5ec36f558453bc665e65a71d39339304b46107b0e2d0edf2905af814fc077
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
